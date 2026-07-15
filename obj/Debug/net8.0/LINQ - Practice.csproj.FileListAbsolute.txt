@@ -1,0 +1,14 @@
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/bin/Debug/net8.0/LINQ - Practice
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/bin/Debug/net8.0/LINQ - Practice.deps.json
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/bin/Debug/net8.0/LINQ - Practice.runtimeconfig.json
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/bin/Debug/net8.0/LINQ - Practice.dll
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/bin/Debug/net8.0/LINQ - Practice.pdb
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/LINQ - Practice.GeneratedMSBuildEditorConfig.editorconfig
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/LINQ - Practice.AssemblyInfoInputs.cache
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/LINQ - Practice.AssemblyInfo.cs
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/LINQ - Practice.csproj.CoreCompileInputs.cache
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/LINQ - Practice.dll
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/refint/LINQ - Practice.dll
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/LINQ - Practice.pdb
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/LINQ - Practice.genruntimeconfig.cache
+/home/muhammadusmanalhaq/Desktop/LINQ - Practice/obj/Debug/net8.0/ref/LINQ - Practice.dll
